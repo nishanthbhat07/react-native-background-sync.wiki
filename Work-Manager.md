@@ -27,7 +27,7 @@ WorkManager in Android is a robust library for handling deferrable and guarantee
 
 
 
-## How It Works
+# How It Works
 
 1. **Initialization**:
    WorkManager initializes during the app startup. It uses system services like JobScheduler or AlarmManager under the hood.
